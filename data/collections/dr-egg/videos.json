@@ -1,6 +1,6 @@
 {
   "collectionId": "dr-egg",
-  "fetchedAt": "2026-11-10T00:56:28.589Z",
+  "fetchedAt": "2026-11-17T01:14:31.923Z",
   "groups": [
     {
       "id": "theater",
@@ -782,13 +782,22 @@
       "id": "latest",
       "videos": [
         {
+          "id": "gtUGbhGaKY0",
+          "title": "500원 동전보다 가벼운 멧밭쥐를 아시나요?",
+          "displayTitle": "500원 동전보다 가벼운 멧밭쥐를 아시나요?",
+          "durationSec": 364,
+          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
+          "group": "latest",
+          "order": 1
+        },
+        {
           "id": "GbjIY3b3VDU",
           "title": "개미를 잡아먹는 개미귀신?! 두 곤충의 놀라운 생태",
           "displayTitle": "개미를 잡아먹는 개미귀신?! 두 곤충의 놀라운 생태",
           "durationSec": 664,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 1
+          "order": 2
         },
         {
           "id": "4AVDbc_ZKmk",
@@ -797,7 +806,7 @@
           "durationSec": 630,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 2
+          "order": 3
         },
         {
           "id": "2pQLGTXulmk",
@@ -806,7 +815,7 @@
           "durationSec": 829,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 3
+          "order": 4
         },
         {
           "id": "2iP9WLTj9mY",
@@ -815,7 +824,7 @@
           "durationSec": 397,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 4
+          "order": 5
         },
         {
           "id": "J8rMuiODfSU",
@@ -824,7 +833,7 @@
           "durationSec": 388,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 5
+          "order": 6
         },
         {
           "id": "9KkDxrXUbNo",
@@ -833,7 +842,7 @@
           "durationSec": 349,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 6
+          "order": 7
         },
         {
           "id": "NdnkDbf2x6Y",
@@ -842,7 +851,7 @@
           "durationSec": 355,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 7
+          "order": 8
         },
         {
           "id": "-XLc-zVNoL4",
@@ -851,7 +860,7 @@
           "durationSec": 408,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 8
+          "order": 9
         },
         {
           "id": "-iwrHpPGUDU",
@@ -860,7 +869,7 @@
           "durationSec": 392,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 9
+          "order": 10
         },
         {
           "id": "Gh18KGCwIB4",
@@ -869,7 +878,7 @@
           "durationSec": 372,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 10
+          "order": 11
         },
         {
           "id": "fmnYksLzmNc",
@@ -878,7 +887,7 @@
           "durationSec": 381,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 11
+          "order": 12
         },
         {
           "id": "HBSy4dJiYE4",
@@ -887,7 +896,7 @@
           "durationSec": 440,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 12
+          "order": 13
         },
         {
           "id": "QrAP3JWak7o",
@@ -896,7 +905,7 @@
           "durationSec": 496,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 13
+          "order": 14
         },
         {
           "id": "xQXJHvZI2cA",
@@ -905,7 +914,7 @@
           "durationSec": 529,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 14
+          "order": 15
         },
         {
           "id": "XIy_ZfLNTyY",
@@ -914,7 +923,7 @@
           "durationSec": 829,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 15
+          "order": 16
         },
         {
           "id": "mk4R_HYLyqg",
@@ -923,7 +932,7 @@
           "durationSec": 559,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 16
+          "order": 17
         },
         {
           "id": "lEYqhuJXaCc",
@@ -932,7 +941,7 @@
           "durationSec": 541,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 17
+          "order": 18
         },
         {
           "id": "y3QE6QMCqxI",
@@ -941,7 +950,7 @@
           "durationSec": 635,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 18
+          "order": 19
         },
         {
           "id": "wygzo4VbIU8",
@@ -950,7 +959,7 @@
           "durationSec": 599,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 19
+          "order": 20
         },
         {
           "id": "QR24NaALuBA",
@@ -959,7 +968,7 @@
           "durationSec": 438,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 20
+          "order": 21
         },
         {
           "id": "LdQPdCnlYcU",
@@ -968,7 +977,7 @@
           "durationSec": 621,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 21
+          "order": 22
         },
         {
           "id": "8XwfyVgYw9w",
@@ -977,7 +986,7 @@
           "durationSec": 557,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 22
+          "order": 23
         },
         {
           "id": "P1y-EojU_p4",
@@ -986,7 +995,7 @@
           "durationSec": 605,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 23
+          "order": 24
         },
         {
           "id": "AmQO_yRj4cw",
@@ -995,7 +1004,7 @@
           "durationSec": 610,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 24
+          "order": 25
         },
         {
           "id": "05dsqCrBrRk",
@@ -1004,7 +1013,7 @@
           "durationSec": 580,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 25
+          "order": 26
         },
         {
           "id": "TGrwT8qaTCs",
@@ -1013,7 +1022,7 @@
           "durationSec": 663,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 26
+          "order": 27
         },
         {
           "id": "xfLRz81jkKU",
@@ -1022,7 +1031,7 @@
           "durationSec": 527,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 27
+          "order": 28
         },
         {
           "id": "Xw2DcN2H8fE",
@@ -1031,22 +1040,13 @@
           "durationSec": 575,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 28
+          "order": 29
         },
         {
           "id": "X_yNl0F2Cxw",
           "title": "외국공벌레에게 레고집 만들어 주었습니다!",
           "displayTitle": "외국공벌레에게 레고집 만들어 주었습니다!",
           "durationSec": 627,
-          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
-          "group": "latest",
-          "order": 29
-        },
-        {
-          "id": "UiAi8tD8mCw",
-          "title": "설날특집! 장수말벌 하이라이트 1시간 몰아보기!",
-          "displayTitle": "설날특집! 장수말벌 하이라이트 1시간 몰아보기!",
-          "durationSec": 3713,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
           "order": 30

@@ -1,6 +1,6 @@
 {
   "collectionId": "numberblocks",
-  "fetchedAt": "2026-11-10T00:56:28.589Z",
+  "fetchedAt": "2026-11-17T01:14:31.923Z",
   "groups": [
     {
       "id": "lv1",
@@ -1111,13 +1111,31 @@
       "id": "mix",
       "videos": [
         {
+          "id": "PzuYeRqmZsQ",
+          "title": "거대한 숫자들 - 아주 큰 숫자 배우기! 어린이용 만화 | 넘버블록스",
+          "displayTitle": "거대한 숫자들 - 아주 큰 숫자 배우기! 어린이용 만화",
+          "durationSec": 3756,
+          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
+          "group": "mix",
+          "order": 1
+        },
+        {
+          "id": "tl8oOwcb2RE",
+          "title": "어린이를 위한 도형: 정사각형, 원, 삼각형 | 숫자 세기 배우기 | 넘버블록스",
+          "displayTitle": "어린이를 위한 도형: 정사각형, 원, 삼각형",
+          "durationSec": 3754,
+          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
+          "group": "mix",
+          "order": 2
+        },
+        {
           "id": "um_ln14D-YY",
           "title": "우울한 날을 위한 무지개 수학 | 숫자 만화 | 넘버블록스",
           "displayTitle": "우울한 날을 위한 무지개 수학",
           "durationSec": 3491,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 1
+          "order": 3
         },
         {
           "id": "Ns3WtyEHNFc",
@@ -1126,7 +1144,7 @@
           "durationSec": 3223,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 2
+          "order": 4
         },
         {
           "id": "LsoG0G_w0QU",
@@ -1135,7 +1153,7 @@
           "durationSec": 4559,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 3
+          "order": 5
         },
         {
           "id": "COjHHp9nDVA",
@@ -1144,7 +1162,7 @@
           "durationSec": 3761,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 4
+          "order": 6
         },
         {
           "id": "Lk7BYXS3eow",
@@ -1153,7 +1171,7 @@
           "durationSec": 3772,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 5
+          "order": 7
         },
         {
           "id": "s58VSz-ugPE",
@@ -1162,7 +1180,7 @@
           "durationSec": 4851,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 6
+          "order": 8
         },
         {
           "id": "P9IsjrhvxJs",
@@ -1171,7 +1189,7 @@
           "durationSec": 5106,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 7
+          "order": 9
         },
         {
           "id": "X4GOj1z_LWE",
@@ -1180,7 +1198,7 @@
           "durationSec": 4551,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 8
+          "order": 10
         },
         {
           "id": "3YVgzmJkCAQ",
@@ -1189,7 +1207,7 @@
           "durationSec": 3767,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 9
+          "order": 11
         },
         {
           "id": "9BjJoNebRFI",
@@ -1198,7 +1216,7 @@
           "durationSec": 3998,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 10
+          "order": 12
         },
         {
           "id": "0nYfWaJKSf4",
@@ -1207,7 +1225,7 @@
           "durationSec": 4565,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 11
+          "order": 13
         },
         {
           "id": "IcAsZCa-g7Y",
@@ -1216,7 +1234,7 @@
           "durationSec": 4566,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 12
+          "order": 14
         },
         {
           "id": "y0nu-xLRxS8",
@@ -1225,7 +1243,7 @@
           "durationSec": 5112,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 13
+          "order": 15
         },
         {
           "id": "ab6aPi_rhdc",
@@ -1234,7 +1252,7 @@
           "durationSec": 3772,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 14
+          "order": 16
         },
         {
           "id": "W7c1bYLrvuo",
@@ -1243,7 +1261,7 @@
           "durationSec": 3219,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 15
+          "order": 17
         },
         {
           "id": "uWHvc0vUrNk",
@@ -1252,7 +1270,7 @@
           "durationSec": 4303,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 16
+          "order": 18
         },
         {
           "id": "NTCdopieWEk",
@@ -1261,7 +1279,7 @@
           "durationSec": 3430,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 17
+          "order": 19
         },
         {
           "id": "Nw_9R_KJWQU",
@@ -1270,7 +1288,7 @@
           "durationSec": 4047,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 18
+          "order": 20
         },
         {
           "id": "Mf-04vZwMpY",
@@ -1279,7 +1297,7 @@
           "durationSec": 3781,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 19
+          "order": 21
         },
         {
           "id": "AU4EpTakxCQ",
@@ -1288,7 +1306,7 @@
           "durationSec": 4039,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 20
+          "order": 22
         },
         {
           "id": "1uJYWfogCwY",
@@ -1297,7 +1315,7 @@
           "durationSec": 1244,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 21
+          "order": 23
         },
         {
           "id": "J_iW5LlKCJw",
@@ -1306,7 +1324,7 @@
           "durationSec": 2426,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 22
+          "order": 24
         },
         {
           "id": "SV1VRkpyC-M",
@@ -1315,7 +1333,7 @@
           "durationSec": 2971,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 23
+          "order": 25
         },
         {
           "id": "dZ1OotK9kIg",
@@ -1324,7 +1342,7 @@
           "durationSec": 3757,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 24
+          "order": 26
         },
         {
           "id": "2z3yJX1B7lM",
@@ -1333,7 +1351,7 @@
           "durationSec": 3217,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 25
+          "order": 27
         },
         {
           "id": "R_tLJgI9_58",
@@ -1342,7 +1360,7 @@
           "durationSec": 3484,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 26
+          "order": 28
         },
         {
           "id": "Ed3vPG8kLHI",
@@ -1351,31 +1369,13 @@
           "durationSec": 6172,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 27
+          "order": 29
         },
         {
           "id": "jDMN6O7qsM0",
           "title": "너는 엄마 아빠보다 똑똑하니 | 아이들을 위한 숫자 세기 모음 | 넘버블록스",
           "displayTitle": "너는 엄마 아빠보다 똑똑하니",
           "durationSec": 1299,
-          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
-          "group": "mix",
-          "order": 28
-        },
-        {
-          "id": "vGkO3RwPF2c",
-          "title": "무지개 수학 한 시간 | 어린이 숫자 배우기 모음집 | 세는 법을 배우다 | 넘버블록스",
-          "displayTitle": "무지개 수학 한 시간",
-          "durationSec": 3746,
-          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
-          "group": "mix",
-          "order": 29
-        },
-        {
-          "id": "gRzJ4siPRrw",
-          "title": "숨바꼭질 챔피언은 누구일까요?  | 어린이 숫자 배우기 모음집 | 세는 법을 배우다 | 넘버블록스",
-          "displayTitle": "숨바꼭질 챔피언은 누구일까요?",
-          "durationSec": 4028,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
           "order": 30

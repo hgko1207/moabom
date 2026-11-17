@@ -1,6 +1,6 @@
 {
   "collectionId": "octonauts",
-  "fetchedAt": "2026-11-10T00:56:28.589Z",
+  "fetchedAt": "2026-11-17T01:14:31.923Z",
   "groups": [
     {
       "id": "s1",
@@ -858,13 +858,31 @@
       "id": "mix",
       "videos": [
         {
+          "id": "0Tmv63vARzA",
+          "title": "옥토넛 🐚 전체 에피소드 🌊 바다의 가장 신기한 생물 탐험",
+          "displayTitle": "옥토넛 전체 에피소드 바다의 가장 신기한 생물 탐험",
+          "durationSec": 5970,
+          "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
+          "group": "mix",
+          "order": 1
+        },
+        {
+          "id": "JmhhREHBdvY",
+          "title": "라이브 🔴 옥토넛 🐙 파도 아래 펼쳐지는 모험 🌊 🐠 어린이 전체 에피소드",
+          "displayTitle": "라이브 옥토넛 파도 아래 펼쳐지는 모험 어린이 전체 에피소드",
+          "durationSec": 4196,
+          "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
+          "group": "mix",
+          "order": 2
+        },
+        {
           "id": "lgQJMWml6u0",
           "title": "라이브 🔴 옥토넛 🚨 위험한 바다 생물 🦈 할로윈 애니메이션",
           "displayTitle": "라이브 옥토넛 위험한 바다 생물 할로윈 애니메이션",
           "durationSec": 3598,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 1
+          "order": 3
         },
         {
           "id": "bfIka7cya2A",
@@ -873,7 +891,7 @@
           "durationSec": 11485,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 2
+          "order": 4
         },
         {
           "id": "f-c7QitKlxk",
@@ -882,7 +900,7 @@
           "durationSec": 7777,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 3
+          "order": 5
         },
         {
           "id": "lHU3S_8j_Nw",
@@ -891,7 +909,7 @@
           "durationSec": 7778,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 4
+          "order": 6
         },
         {
           "id": "0vk3HmgApL4",
@@ -900,7 +918,7 @@
           "durationSec": 4197,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 5
+          "order": 7
         },
         {
           "id": "qMqAWc5to-U",
@@ -909,7 +927,7 @@
           "durationSec": 4196,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 6
+          "order": 8
         },
         {
           "id": "LDQBlgmvcfc",
@@ -918,7 +936,7 @@
           "durationSec": 7901,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 7
+          "order": 9
         },
         {
           "id": "1eo37zeDo0M",
@@ -927,7 +945,7 @@
           "durationSec": 7777,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 8
+          "order": 10
         },
         {
           "id": "0ktTkgUNBeQ",
@@ -936,7 +954,7 @@
           "durationSec": 1809,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 9
+          "order": 11
         },
         {
           "id": "3TVX05671Lo",
@@ -945,7 +963,7 @@
           "durationSec": 9096,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 10
+          "order": 12
         },
         {
           "id": "S6Omr4aea-g",
@@ -954,7 +972,7 @@
           "durationSec": 1810,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 11
+          "order": 13
         },
         {
           "id": "rNItjCRXNU8",
@@ -963,7 +981,7 @@
           "durationSec": 14465,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 12
+          "order": 14
         },
         {
           "id": "6MD8fFRGoME",
@@ -972,7 +990,7 @@
           "durationSec": 4793,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 13
+          "order": 15
         },
         {
           "id": "smCXOurkDfI",
@@ -981,7 +999,7 @@
           "durationSec": 3723,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 14
+          "order": 16
         },
         {
           "id": "v2EUHJwtqbw",
@@ -990,7 +1008,7 @@
           "durationSec": 3600,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 15
+          "order": 17
         },
         {
           "id": "DufksGWb0RU",
@@ -999,7 +1017,7 @@
           "durationSec": 3600,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 16
+          "order": 18
         },
         {
           "id": "EVH4ZqmB_z8",
@@ -1008,7 +1026,7 @@
           "durationSec": 6357,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 17
+          "order": 19
         },
         {
           "id": "Idrr2FYycy8",
@@ -1017,7 +1035,7 @@
           "durationSec": 1810,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 18
+          "order": 20
         },
         {
           "id": "clW5c0eV7cY",
@@ -1026,7 +1044,7 @@
           "durationSec": 4196,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 19
+          "order": 21
         },
         {
           "id": "SiUUXH6fPKI",
@@ -1035,7 +1053,7 @@
           "durationSec": 1810,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 20
+          "order": 22
         },
         {
           "id": "JiqXuVC7y_o",
@@ -1044,7 +1062,7 @@
           "durationSec": 10762,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 21
+          "order": 23
         },
         {
           "id": "k7hkToeni44",
@@ -1053,7 +1071,7 @@
           "durationSec": 1810,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 22
+          "order": 24
         },
         {
           "id": "7Cx3KIG6O9E",
@@ -1062,7 +1080,7 @@
           "durationSec": 11358,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 23
+          "order": 25
         },
         {
           "id": "Bj1ywxydH1g",
@@ -1071,31 +1089,13 @@
           "durationSec": 1810,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 24
+          "order": 26
         },
         {
           "id": "vCSMbIoAjk0",
           "title": "바다 탐험대 옥토넛 - 💦  첨벙첨벙 바다 생물을 만나 봐요! 🦑 - 180분+ 편집 - 모음집",
           "displayTitle": "첨벙첨벙 바다 생물을 만나 봐요!",
           "durationSec": 11359,
-          "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
-          "group": "mix",
-          "order": 25
-        },
-        {
-          "id": "NzKax-3NvJ0",
-          "title": "바다 탐험대 옥토넛 - 🐙 친구를 구해라 🫶 - 30분+ 편집 - 모음집",
-          "displayTitle": "친구를 구해라",
-          "durationSec": 1809,
-          "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
-          "group": "mix",
-          "order": 26
-        },
-        {
-          "id": "sPQ9dyaDBYE",
-          "title": "바다 탐험대 옥토넛 -🐻‍❄️😼🐧 해양 생물 구조대 출동! 🛟 - 180분+ 편집 - 모음집",
-          "displayTitle": "해양 생물 구조대 출동!",
-          "durationSec": 10884,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
           "order": 27

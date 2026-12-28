@@ -212,6 +212,32 @@ describe('collect', () => {
     };
     await expect(collect(client, config(), new Date(), () => {})).rejects.toThrow(/playlistNotFound/);
   });
+
+  describe('a playlist the channel deleted', () => {
+    const failing = (reason: string): YouTubeClient => ({
+      searchChannels: async () => [],
+      channelPlaylists: async () => [],
+      playlistItems: async () => {
+        throw new ApiError('playlistItems', reason === 'playlistNotFound' ? 404 : 403, reason, '');
+      },
+      // v0-1 has been deleted since: it drops out like in any other refresh
+      videos: async (ids) => ids.filter((id) => id !== 'v0-1').map((id) => video(id)),
+    });
+
+    it('keeps the videos the group had last time, still checked, and says so', async () => {
+      const logs: string[] = [];
+      const next = await collect(failing('playlistNotFound'), config(), new Date(), (m) => logs.push(m), data([3]));
+      expect(next.groups[0]!.videos.map((v) => [v.id, v.order])).toEqual([
+        ['v0-0', 1],
+        ['v0-2', 2],
+      ]);
+      expect(logs[0]).toMatch(/^WARNING \[numberblocks\/lv1\] playlist PL1 is gone, keeping the 3 videos/);
+    });
+
+    it('still stops the run on any other API failure', async () => {
+      await expect(collect(failing('quotaExceeded'), config(), new Date(), () => {}, data([3]))).rejects.toThrow(/quotaExceeded/);
+    });
+  });
 });
 
 describe('selectUploads', () => {

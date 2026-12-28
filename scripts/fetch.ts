@@ -3,7 +3,8 @@
 //   node scripts/fetch.ts fetch --collection <id> | --all [--force]
 //   node scripts/fetch.ts draft-groups --collection <id> --ranges 1-15,16-30 [--pattern <regex>]
 //     drafts groups (video ID lists) from the channel uploads by episode number, for a parent to review
-// Any API failure aborts before writing, so a broken run never replaces good data (SPEC §7, F3).
+// Any API failure aborts before writing, so a broken run never replaces good data (SPEC §7, F3). One exception:
+// a playlist its channel has deleted, whose group goes on with the videos it had last time (playlistEntries).
 
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
@@ -17,7 +18,7 @@ import {
   type UploadsSource,
   type VideoRecord,
 } from '../src/config.ts';
-import { createClient, type PlaylistEntry, type VideoDetails, type YouTubeClient } from './youtube.ts';
+import { ApiError, createClient, type PlaylistEntry, type VideoDetails, type YouTubeClient } from './youtube.ts';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CONFIG_DIR = join(ROOT, 'config', 'collections');
@@ -137,11 +138,34 @@ export function selectUploads(
   return (rule.latest ? matches.slice(0, rule.latest) : matches).map((e, position) => ({ videoId: e.videoId, position }));
 }
 
+/**
+ * A playlist the channel has deleted (404) must not stop every other collection from refreshing: the group goes on
+ * with the videos it had last time, still checked one by one. Any other API failure, and a group with nothing from
+ * last time, stops the run.
+ */
+async function playlistEntries(
+  client: YouTubeClient,
+  config: CollectionConfig,
+  group: CollectionGroup,
+  prev: CollectionData | null,
+  log: Log,
+): Promise<PlaylistEntry[]> {
+  try {
+    return await client.playlistItems(group.playlistId!);
+  } catch (e) {
+    const kept = prev?.groups.find((g) => g.id === group.id)?.videos ?? [];
+    if (!(e instanceof ApiError) || e.reason !== 'playlistNotFound' || kept.length === 0) throw e;
+    log(`WARNING [${config.id}/${group.id}] playlist ${group.playlistId} is gone, keeping the ${kept.length} videos from last time (list them as "videos" in the config, or pick another playlist)`);
+    return kept.map((v, position) => ({ videoId: v.id, position }));
+  }
+}
+
 export async function collect(
   client: YouTubeClient,
   config: CollectionConfig,
   now: Date,
   log: Log,
+  prev: CollectionData | null = null,
 ): Promise<CollectionData> {
   const groups: CollectionData['groups'] = [];
   // Channel uploads are read once per collection and shared by every `uploads` group.
@@ -165,7 +189,7 @@ export async function collect(
     } else {
       entries = group.videos
         ? group.videos.map((videoId, position) => ({ videoId, position }))
-        : await client.playlistItems(group.playlistId!);
+        : await playlistEntries(client, config, group, prev, log);
       details = new Map((await client.videos([...new Set(entries.map((e) => e.videoId))])).map((v) => [v.id, v]));
     }
     const videos = selectVideos(config, group, entries, details, log);
@@ -335,8 +359,8 @@ async function fetchCommand(client: YouTubeClient, flags: Map<string, string | t
   const results: CollectionData[] = [];
   const problems: string[] = [];
   for (const config of configs) {
-    const data = await collect(client, config, now, console.log);
     const prev = (await readJson(join(DATA_DIR, config.id, 'videos.json'))) as CollectionData | null;
+    const data = await collect(client, config, now, console.log, prev);
     problems.push(...checkSafety(prev, data, force).map((p) => `[${config.id}] ${p}`));
     results.push(data);
   }

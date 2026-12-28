@@ -104,7 +104,7 @@ src/icons.ts, src/styles.css   아이콘·디자인 토큰
    - 그룹마다 `videos` 또는 `playlistItems.list`(50개씩 페이지) → `videos.list`(50개 배치)
    - 제외: 화이트리스트 밖 채널(경고), `embeddable=false`, 비공개, 응답에 없는 ID(삭제), Shorts(설정 시), `titleExcludePatterns`
    - **캐시 없음**: 매 실행 전체 조회(API 30일 갱신 정책을 자동으로 지킴, 쿼터 주당 수십 유닛)
-   - **안전장치(F3)**: API 오류·재생목록 조회 실패가 하나라도 있으면 파일을 쓰지 않고 exit 1. 그룹이 0건이 되거나 직전보다 50% 넘게 줄면 `--force` 없이는 실패. 직전 데이터가 없는 첫 실행은 비교 생략.
+   - **안전장치(F3)**: API 오류·재생목록 조회 실패가 하나라도 있으면 파일을 쓰지 않고 exit 1. 다만 채널이 지운 재생목록(404 `playlistNotFound`)은 그 그룹만 직전 영상 목록으로 이어 가고 `WARNING`을 남긴다(2026-12-28: 옥토넛 시즌 재생목록 3개가 지워져 전체 갱신이 다섯 주 동안 멈췄던 일). 그룹이 0건이 되거나 직전보다 50% 넘게 줄면 `--force` 없이는 실패. 직전 데이터가 없는 첫 실행은 비교 생략.
    - 출력 `data/collections/{id}/videos.json`: `{ collectionId, fetchedAt, groups: [{ id, videos: [...] }] }`
 4. 영상 레코드: `{ id, title, displayTitle, durationSec, channelId, group, order }`
 5. 썸네일 `https://i.ytimg.com/vi/{id}/hqdefault.jpg`

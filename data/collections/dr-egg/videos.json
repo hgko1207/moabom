@@ -1,6 +1,6 @@
 {
   "collectionId": "dr-egg",
-  "fetchedAt": "2026-11-17T01:14:31.923Z",
+  "fetchedAt": "2026-12-28T00:38:54.861Z",
   "groups": [
     {
       "id": "theater",
@@ -782,40 +782,121 @@
       "id": "latest",
       "videos": [
         {
+          "id": "Tgnt7VK_dQE",
+          "title": "나무에 숨어 사는 미스터리한 곤충, 이끼개미귀신! [놀라운 생생탐험]",
+          "displayTitle": "나무에 숨어 사는 미스터리한 곤충, 이끼개미귀신!",
+          "durationSec": 419,
+          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
+          "group": "latest",
+          "order": 1
+        },
+        {
+          "id": "0X4Jy-6_CE4",
+          "title": "최대규모 산천어 양식장을 방문하였습니다!",
+          "displayTitle": "최대규모 산천어 양식장을 방문하였습니다!",
+          "durationSec": 958,
+          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
+          "group": "latest",
+          "order": 2
+        },
+        {
+          "id": "5Q1pIacDGpk",
+          "title": "플라스틱화석 발견! 이건 뭐지?...",
+          "displayTitle": "플라스틱화석 발견! 이건 뭐지?...",
+          "durationSec": 686,
+          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
+          "group": "latest",
+          "order": 3
+        },
+        {
+          "id": "cWc4YO1mLhg",
+          "title": "문어의 탄생부터 죽음까지! 우리가 몰랐던 문어의 비밀 [놀라운 생생탐험]",
+          "displayTitle": "문어의 탄생부터 죽음까지! 우리가 몰랐던 문어의 비밀",
+          "durationSec": 423,
+          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
+          "group": "latest",
+          "order": 4
+        },
+        {
+          "id": "uE1DzDSrXnk",
+          "title": "숭어의 비밀! 왜 뛰어오르는 걸까? [놀라운 생생탐험]",
+          "displayTitle": "숭어의 비밀! 왜 뛰어오르는 걸까?",
+          "durationSec": 412,
+          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
+          "group": "latest",
+          "order": 5
+        },
+        {
+          "id": "pGpqew7aEqA",
+          "title": "개미를 잡아먹는 개미귀신?! 두 곤충의 놀라운 생태",
+          "displayTitle": "개미를 잡아먹는 개미귀신?! 두 곤충의 놀라운 생태",
+          "durationSec": 664,
+          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
+          "group": "latest",
+          "order": 6
+        },
+        {
+          "id": "EQaN7zNWzAk",
+          "title": "헤라클레스 장수풍뎅이 vs 우리나라 장수풍뎅이 비교관찰!",
+          "displayTitle": "헤라클레스 장수풍뎅이 vs 우리나라 장수풍뎅이 비교관찰!",
+          "durationSec": 829,
+          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
+          "group": "latest",
+          "order": 7
+        },
+        {
+          "id": "m94vmE8QRdo",
+          "title": "수백만 년의 전쟁! 말벌과 꿀벌의 끝나지 않는 싸움~",
+          "displayTitle": "수백만 년의 전쟁! 말벌과 꿀벌의 끝나지 않는 싸움~",
+          "durationSec": 630,
+          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
+          "group": "latest",
+          "order": 8
+        },
+        {
+          "id": "6Gh81hAreQM",
+          "title": "지구 최강의 포식자?! 티라노사우루스의 모든 것! [놀라운 생생탐험]",
+          "displayTitle": "지구 최강의 포식자?! 티라노사우루스의 모든 것!",
+          "durationSec": 718,
+          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
+          "group": "latest",
+          "order": 9
+        },
+        {
+          "id": "KXOUoGzZFf0",
+          "title": "부산 바다에도 공룡이 살았다?! 발견된 화석의 놀라운 비밀 [놀라운 생생탐험]",
+          "displayTitle": "부산 바다에도 공룡이 살았다?! 발견된 화석의 놀라운 비밀",
+          "durationSec": 505,
+          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
+          "group": "latest",
+          "order": 10
+        },
+        {
+          "id": "ghy1jc5tnuY",
+          "title": "빙하기를 지배했던 거대한 생물! 털매머드의 비밀 [놀라운 생생탐험]",
+          "displayTitle": "빙하기를 지배했던 거대한 생물! 털매머드의 비밀",
+          "durationSec": 505,
+          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
+          "group": "latest",
+          "order": 11
+        },
+        {
+          "id": "qjbnTt5nvWU",
+          "title": "이런 생물까지 판다고?! 상상 초월 곤충샵에 가봤습니다..",
+          "displayTitle": "이런 생물까지 판다고?! 상상 초월 곤충샵에 가봤습니다..",
+          "durationSec": 1333,
+          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
+          "group": "latest",
+          "order": 12
+        },
+        {
           "id": "gtUGbhGaKY0",
           "title": "500원 동전보다 가벼운 멧밭쥐를 아시나요?",
           "displayTitle": "500원 동전보다 가벼운 멧밭쥐를 아시나요?",
           "durationSec": 364,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 1
-        },
-        {
-          "id": "GbjIY3b3VDU",
-          "title": "개미를 잡아먹는 개미귀신?! 두 곤충의 놀라운 생태",
-          "displayTitle": "개미를 잡아먹는 개미귀신?! 두 곤충의 놀라운 생태",
-          "durationSec": 664,
-          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
-          "group": "latest",
-          "order": 2
-        },
-        {
-          "id": "4AVDbc_ZKmk",
-          "title": "수백만 년의 전쟁! 말벌과 꿀벌의 끝나지 않는 싸움~",
-          "displayTitle": "수백만 년의 전쟁! 말벌과 꿀벌의 끝나지 않는 싸움~",
-          "durationSec": 630,
-          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
-          "group": "latest",
-          "order": 3
-        },
-        {
-          "id": "2pQLGTXulmk",
-          "title": "헤라클레스와 한국 장수풍뎅이, 뭐가 다를까?",
-          "displayTitle": "헤라클레스와 한국 장수풍뎅이, 뭐가 다를까?",
-          "durationSec": 829,
-          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
-          "group": "latest",
-          "order": 4
+          "order": 13
         },
         {
           "id": "2iP9WLTj9mY",
@@ -824,7 +905,7 @@
           "durationSec": 397,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 5
+          "order": 14
         },
         {
           "id": "J8rMuiODfSU",
@@ -833,7 +914,7 @@
           "durationSec": 388,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 6
+          "order": 15
         },
         {
           "id": "9KkDxrXUbNo",
@@ -842,7 +923,7 @@
           "durationSec": 349,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 7
+          "order": 16
         },
         {
           "id": "NdnkDbf2x6Y",
@@ -851,7 +932,7 @@
           "durationSec": 355,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 8
+          "order": 17
         },
         {
           "id": "-XLc-zVNoL4",
@@ -860,7 +941,7 @@
           "durationSec": 408,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 9
+          "order": 18
         },
         {
           "id": "-iwrHpPGUDU",
@@ -869,7 +950,7 @@
           "durationSec": 392,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 10
+          "order": 19
         },
         {
           "id": "Gh18KGCwIB4",
@@ -878,7 +959,7 @@
           "durationSec": 372,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 11
+          "order": 20
         },
         {
           "id": "fmnYksLzmNc",
@@ -887,7 +968,7 @@
           "durationSec": 381,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 12
+          "order": 21
         },
         {
           "id": "HBSy4dJiYE4",
@@ -896,7 +977,7 @@
           "durationSec": 440,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 13
+          "order": 22
         },
         {
           "id": "QrAP3JWak7o",
@@ -905,7 +986,7 @@
           "durationSec": 496,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 14
+          "order": 23
         },
         {
           "id": "xQXJHvZI2cA",
@@ -914,7 +995,7 @@
           "durationSec": 529,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 15
+          "order": 24
         },
         {
           "id": "XIy_ZfLNTyY",
@@ -923,7 +1004,7 @@
           "durationSec": 829,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 16
+          "order": 25
         },
         {
           "id": "mk4R_HYLyqg",
@@ -932,7 +1013,7 @@
           "durationSec": 559,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 17
+          "order": 26
         },
         {
           "id": "lEYqhuJXaCc",
@@ -941,7 +1022,7 @@
           "durationSec": 541,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 18
+          "order": 27
         },
         {
           "id": "y3QE6QMCqxI",
@@ -950,7 +1031,7 @@
           "durationSec": 635,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 19
+          "order": 28
         },
         {
           "id": "wygzo4VbIU8",
@@ -959,94 +1040,13 @@
           "durationSec": 599,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
-          "order": 20
+          "order": 29
         },
         {
           "id": "QR24NaALuBA",
           "title": "3D종이로 초대형 장수풍뎅이 완성!",
           "displayTitle": "3D종이로 초대형 장수풍뎅이 완성!",
           "durationSec": 438,
-          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
-          "group": "latest",
-          "order": 21
-        },
-        {
-          "id": "LdQPdCnlYcU",
-          "title": "안경원숭이, 곰쿠스쿠스 발견! 탕코코 국립공원 가다.[EP.4 마나도]",
-          "displayTitle": "안경원숭이, 곰쿠스쿠스 발견! 탕코코 국립공원 가다.",
-          "durationSec": 621,
-          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
-          "group": "latest",
-          "order": 22
-        },
-        {
-          "id": "8XwfyVgYw9w",
-          "title": "초대왕 괴생명체를 잡았습니다! [EP3.마나도]",
-          "displayTitle": "초대왕 괴생명체를 잡았습니다!",
-          "durationSec": 557,
-          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
-          "group": "latest",
-          "order": 23
-        },
-        {
-          "id": "P1y-EojU_p4",
-          "title": "야생 멘티스쉬림프 포획 대작전! [EP2.마나도]",
-          "displayTitle": "야생 멘티스쉬림프 포획 대작전!",
-          "durationSec": 605,
-          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
-          "group": "latest",
-          "order": 24
-        },
-        {
-          "id": "AmQO_yRj4cw",
-          "title": "바닷 속 상어 떼와 거북이 아파트 발견! [EP1.마나도]",
-          "displayTitle": "바닷 속 상어 떼와 거북이 아파트 발견!",
-          "durationSec": 610,
-          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
-          "group": "latest",
-          "order": 25
-        },
-        {
-          "id": "05dsqCrBrRk",
-          "title": "장어양식장 탐방! 수 백마리 장어 밥주기~",
-          "displayTitle": "장어양식장 탐방! 수 백마리 장어 밥주기~",
-          "durationSec": 580,
-          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
-          "group": "latest",
-          "order": 26
-        },
-        {
-          "id": "TGrwT8qaTCs",
-          "title": "빈 새둥지에는 어떤 생물이 있을까요?",
-          "displayTitle": "빈 새둥지에는 어떤 생물이 있을까요?",
-          "durationSec": 663,
-          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
-          "group": "latest",
-          "order": 27
-        },
-        {
-          "id": "xfLRz81jkKU",
-          "title": "타조인간 등장! 타조알을 지켜라~[생물극장EP.16]",
-          "displayTitle": "타조인간 등장! 타조알을 지켜라~",
-          "durationSec": 527,
-          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
-          "group": "latest",
-          "order": 28
-        },
-        {
-          "id": "Xw2DcN2H8fE",
-          "title": "저빌에게 15M 대형 미로를 만들어주었습니다!",
-          "displayTitle": "저빌에게 15M 대형 미로를 만들어주었습니다!",
-          "durationSec": 575,
-          "channelId": "UCyhmwp12LECf7lvw7vddVPA",
-          "group": "latest",
-          "order": 29
-        },
-        {
-          "id": "X_yNl0F2Cxw",
-          "title": "외국공벌레에게 레고집 만들어 주었습니다!",
-          "displayTitle": "외국공벌레에게 레고집 만들어 주었습니다!",
-          "durationSec": 627,
           "channelId": "UCyhmwp12LECf7lvw7vddVPA",
           "group": "latest",
           "order": 30

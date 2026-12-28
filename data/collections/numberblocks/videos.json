@@ -1,6 +1,6 @@
 {
   "collectionId": "numberblocks",
-  "fetchedAt": "2026-11-17T01:14:31.923Z",
+  "fetchedAt": "2026-12-28T00:38:54.861Z",
   "groups": [
     {
       "id": "lv1",
@@ -1111,13 +1111,112 @@
       "id": "mix",
       "videos": [
         {
+          "id": "hING_4rmjXA",
+          "title": "눈 속 모험! | 어린이 숫자 세기 | 숫자 만화 | 넘버블록스",
+          "displayTitle": "눈 속 모험!",
+          "durationSec": 4577,
+          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
+          "group": "mix",
+          "order": 1
+        },
+        {
+          "id": "-7ZtwC86Fis",
+          "title": "새해맞이 카운트다운! | 123 어린이 숫자 세기 | 넘버블록스",
+          "displayTitle": "새해맞이 카운트다운!",
+          "durationSec": 4832,
+          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
+          "group": "mix",
+          "order": 2
+        },
+        {
+          "id": "0emGFpYgVfc",
+          "title": "숫자 이야기 | 어린이 숫자 배우기 | 넘버블록스",
+          "displayTitle": "숫자 이야기",
+          "durationSec": 3757,
+          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
+          "group": "mix",
+          "order": 3
+        },
+        {
+          "id": "Mo3Yx-XvCqY",
+          "title": "넘버블록스가 전하는 메리 크리스마스! | 어린이 숫자 세기 모음 | 넘버블록스",
+          "displayTitle": "넘버블록스가 전하는 메리 크리스마스!",
+          "durationSec": 4281,
+          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
+          "group": "mix",
+          "order": 4
+        },
+        {
+          "id": "8iYssZ_l7Hw",
+          "title": "넘버블록스 메가 마라톤과 함께하는 즐거운 하누카! | 어린이 숫자 세기 학습 | 넘버블록스",
+          "displayTitle": "넘버블록스 메가 마라톤과 함께하는 즐거운 하누카!",
+          "durationSec": 4293,
+          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
+          "group": "mix",
+          "order": 5
+        },
+        {
+          "id": "MqvRNUSlnY0",
+          "title": "크리스마스 노래와 숫자 | 어린이 숫자 세기 학습 | 넘버블록스",
+          "displayTitle": "크리스마스 노래와 숫자",
+          "durationSec": 4346,
+          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
+          "group": "mix",
+          "order": 6
+        },
+        {
+          "id": "hO5L6CT8Cfo",
+          "title": "크리스마스 특집 모음집 🎄 | 숫자 세기 배우기 | 넘버블록스",
+          "displayTitle": "크리스마스 특집 모음집",
+          "durationSec": 4559,
+          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
+          "group": "mix",
+          "order": 7
+        },
+        {
+          "id": "0_XHz-J5l-s",
+          "title": "넘버블록 2 대 뱀들 | 어린이 숫자 세기 모음 | 숫자 만화 | 넘버블록",
+          "displayTitle": "넘버블록 2 대 뱀들",
+          "durationSec": 3767,
+          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
+          "group": "mix",
+          "order": 8
+        },
+        {
+          "id": "erdSfCjQoJY",
+          "title": "뺄셈 배우기 | 어린이용 숫자 그림 수학 | 넘버블록스",
+          "displayTitle": "뺄셈 배우기",
+          "durationSec": 3489,
+          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
+          "group": "mix",
+          "order": 9
+        },
+        {
+          "id": "-NKlB1slraU",
+          "title": "비 오는 날의 수학 놀이! 🌧️ | 숫자 만화 | 넘버블록스",
+          "displayTitle": "비 오는 날의 수학 놀이!",
+          "durationSec": 3768,
+          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
+          "group": "mix",
+          "order": 10
+        },
+        {
+          "id": "m15_KCSRriE",
+          "title": "덧셈 배우기 | 어린이용 123 수학 그림 | 넘버블록스 | 세는 법을 배우다",
+          "displayTitle": "덧셈 배우기",
+          "durationSec": 3754,
+          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
+          "group": "mix",
+          "order": 11
+        },
+        {
           "id": "PzuYeRqmZsQ",
           "title": "거대한 숫자들 - 아주 큰 숫자 배우기! 어린이용 만화 | 넘버블록스",
           "displayTitle": "거대한 숫자들 - 아주 큰 숫자 배우기! 어린이용 만화",
           "durationSec": 3756,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 1
+          "order": 12
         },
         {
           "id": "tl8oOwcb2RE",
@@ -1126,7 +1225,7 @@
           "durationSec": 3754,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 2
+          "order": 13
         },
         {
           "id": "um_ln14D-YY",
@@ -1135,7 +1234,7 @@
           "durationSec": 3491,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 3
+          "order": 14
         },
         {
           "id": "Ns3WtyEHNFc",
@@ -1144,7 +1243,7 @@
           "durationSec": 3223,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 4
+          "order": 15
         },
         {
           "id": "LsoG0G_w0QU",
@@ -1153,7 +1252,7 @@
           "durationSec": 4559,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 5
+          "order": 16
         },
         {
           "id": "COjHHp9nDVA",
@@ -1162,7 +1261,7 @@
           "durationSec": 3761,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 6
+          "order": 17
         },
         {
           "id": "Lk7BYXS3eow",
@@ -1171,7 +1270,7 @@
           "durationSec": 3772,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 7
+          "order": 18
         },
         {
           "id": "s58VSz-ugPE",
@@ -1180,7 +1279,7 @@
           "durationSec": 4851,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 8
+          "order": 19
         },
         {
           "id": "P9IsjrhvxJs",
@@ -1189,7 +1288,7 @@
           "durationSec": 5106,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 9
+          "order": 20
         },
         {
           "id": "X4GOj1z_LWE",
@@ -1198,7 +1297,7 @@
           "durationSec": 4551,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 10
+          "order": 21
         },
         {
           "id": "3YVgzmJkCAQ",
@@ -1207,7 +1306,7 @@
           "durationSec": 3767,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 11
+          "order": 22
         },
         {
           "id": "9BjJoNebRFI",
@@ -1216,7 +1315,7 @@
           "durationSec": 3998,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 12
+          "order": 23
         },
         {
           "id": "0nYfWaJKSf4",
@@ -1225,7 +1324,7 @@
           "durationSec": 4565,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 13
+          "order": 24
         },
         {
           "id": "IcAsZCa-g7Y",
@@ -1234,7 +1333,7 @@
           "durationSec": 4566,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 14
+          "order": 25
         },
         {
           "id": "y0nu-xLRxS8",
@@ -1243,7 +1342,7 @@
           "durationSec": 5112,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 15
+          "order": 26
         },
         {
           "id": "ab6aPi_rhdc",
@@ -1252,7 +1351,7 @@
           "durationSec": 3772,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 16
+          "order": 27
         },
         {
           "id": "W7c1bYLrvuo",
@@ -1261,7 +1360,7 @@
           "durationSec": 3219,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 17
+          "order": 28
         },
         {
           "id": "uWHvc0vUrNk",
@@ -1270,112 +1369,13 @@
           "durationSec": 4303,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
-          "order": 18
+          "order": 29
         },
         {
           "id": "NTCdopieWEk",
           "title": "넘버블록 7과 함께하는 무지개 숫자 세기 🌈 | 세는 법을 배우다 | 넘버블록스",
           "displayTitle": "넘버블록 7과 함께하는 무지개 숫자 세기",
           "durationSec": 3430,
-          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
-          "group": "mix",
-          "order": 19
-        },
-        {
-          "id": "Nw_9R_KJWQU",
-          "title": "유치원을 위한 레벨 2 숫자 세기와 수학 | 어린이 숫자 배우기 모음집 | 넘버블록스",
-          "displayTitle": "유치원을 위한 레벨 2 숫자 세기와 수학",
-          "durationSec": 4047,
-          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
-          "group": "mix",
-          "order": 20
-        },
-        {
-          "id": "Mf-04vZwMpY",
-          "title": "엉뚱한 숫자들! 신나는 수학 놀이 | 어린이 숫자 배우기 모음집 | 세는 법을 배우다 | 넘버블록스",
-          "displayTitle": "엉뚱한 숫자들! 신나는 수학 놀이",
-          "durationSec": 3781,
-          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
-          "group": "mix",
-          "order": 21
-        },
-        {
-          "id": "AU4EpTakxCQ",
-          "title": "어린이를 위한 쉬운 덧셈과 뺄셈 ➕➖ | 세는 법을 배우다 | 넘버블록스",
-          "displayTitle": "어린이를 위한 쉬운 덧셈과 뺄셈",
-          "durationSec": 4039,
-          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
-          "group": "mix",
-          "order": 22
-        },
-        {
-          "id": "1uJYWfogCwY",
-          "title": "넘버블록을 그려봐요 - 미술 및 공예 | 세는 법을 배우다 | 넘버블록스",
-          "displayTitle": "넘버블록을 그려봐요 - 미술 및 공예",
-          "durationSec": 1244,
-          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
-          "group": "mix",
-          "order": 23
-        },
-        {
-          "id": "J_iW5LlKCJw",
-          "title": "숫자나라에 외계인이?! | 어린이 숫자 배우기 모음집 | 세는 법을 배우다 | 넘버블록스",
-          "displayTitle": "숫자나라에 외계인이?!",
-          "durationSec": 2426,
-          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
-          "group": "mix",
-          "order": 24
-        },
-        {
-          "id": "SV1VRkpyC-M",
-          "title": "학교로 돌아가는 패턴과 순서 배우기 | 어린이 숫자 배우기 모음집 | 세는 법을 배우다 | 넘버블록스",
-          "displayTitle": "학교로 돌아가는 패턴과 순서 배우기",
-          "durationSec": 2971,
-          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
-          "group": "mix",
-          "order": 25
-        },
-        {
-          "id": "dZ1OotK9kIg",
-          "title": "신학기 스포츠 스페셜 | 어린이 숫자 배우기 모음집 | 세는 법을 배우다 | 넘버블록스",
-          "displayTitle": "신학기 스포츠 스페셜",
-          "durationSec": 3757,
-          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
-          "group": "mix",
-          "order": 26
-        },
-        {
-          "id": "2z3yJX1B7lM",
-          "title": "곱셈과 나눗셈 - 신학기 홈스쿨링 | 어린이 숫자 배우기 모음집 | 세는 법을 배우다 | 넘버블록스",
-          "displayTitle": "곱셈과 나눗셈 - 신학기 홈스쿨링",
-          "durationSec": 3217,
-          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
-          "group": "mix",
-          "order": 27
-        },
-        {
-          "id": "R_tLJgI9_58",
-          "title": "친절, 숫자 세기, 숫자, 우정, 팀워크 배우기 | 세는 법을 배우다 | 넘버블록스",
-          "displayTitle": "친절, 숫자 세기, 숫자, 우정, 팀워크 배우기",
-          "durationSec": 3484,
-          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
-          "group": "mix",
-          "order": 28
-        },
-        {
-          "id": "Ed3vPG8kLHI",
-          "title": "거인의 나라! - 큰 아이들을 위한 큰 숫자 | 어린이 숫자 배우기 모음집 | 세는 법을 배우다 | 넘버블록스",
-          "displayTitle": "거인의 나라! - 큰 아이들을 위한 큰 숫자",
-          "durationSec": 6172,
-          "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
-          "group": "mix",
-          "order": 29
-        },
-        {
-          "id": "jDMN6O7qsM0",
-          "title": "너는 엄마 아빠보다 똑똑하니 | 아이들을 위한 숫자 세기 모음 | 넘버블록스",
-          "displayTitle": "너는 엄마 아빠보다 똑똑하니",
-          "durationSec": 1299,
           "channelId": "UCR9zv3dquE6GURdKGJkVz-g",
           "group": "mix",
           "order": 30

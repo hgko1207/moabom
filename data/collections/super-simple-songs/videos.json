@@ -1,6 +1,6 @@
 {
   "collectionId": "super-simple-songs",
-  "fetchedAt": "2026-11-17T01:14:31.923Z",
+  "fetchedAt": "2026-12-28T00:38:54.861Z",
   "groups": [
     {
       "id": "nursery",
@@ -2770,13 +2770,31 @@
       "id": "long",
       "videos": [
         {
+          "id": "lGCLpg82QDU",
+          "title": "Best of 2026! 🌟 | Top Toddler Playlist from Super Simple Songs",
+          "displayTitle": "Best of 2026!",
+          "durationSec": 3299,
+          "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
+          "group": "long",
+          "order": 1
+        },
+        {
+          "id": "-3AsLwDYFKs",
+          "title": "Top 20 Kids Christmas Songs | 🎁🎄🎅 Happy Holidays from Super Simple Songs!",
+          "displayTitle": "Top 20 Kids Christmas Songs",
+          "durationSec": 3081,
+          "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
+          "group": "long",
+          "order": 2
+        },
+        {
           "id": "KKNHyhl6aXU",
           "title": "Top 20 Halloween Songs 🎃 🍬| Kids Songs | Super Simple Songs",
           "displayTitle": "Top 20 Halloween Songs",
           "durationSec": 3110,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 1
+          "order": 3
         },
         {
           "id": "GzIObE7uR8Q",
@@ -2785,7 +2803,7 @@
           "durationSec": 2871,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 2
+          "order": 4
         },
         {
           "id": "2QtoaV22rpY",
@@ -2794,7 +2812,7 @@
           "durationSec": 2817,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 3
+          "order": 5
         },
         {
           "id": "LLgTFZP3IQQ",
@@ -2803,7 +2821,7 @@
           "durationSec": 3302,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 4
+          "order": 6
         },
         {
           "id": "BG8HLIvuK24",
@@ -2812,7 +2830,7 @@
           "durationSec": 2974,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 5
+          "order": 7
         },
         {
           "id": "jZnBNf0GJyU",
@@ -2821,7 +2839,7 @@
           "durationSec": 3417,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 6
+          "order": 8
         },
         {
           "id": "q1DinydBRNE",
@@ -2830,7 +2848,7 @@
           "durationSec": 3047,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 7
+          "order": 9
         },
         {
           "id": "N8gOM-A3cUw",
@@ -2839,7 +2857,7 @@
           "durationSec": 3182,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 8
+          "order": 10
         },
         {
           "id": "L1C9NJpQMRk",
@@ -2848,7 +2866,7 @@
           "durationSec": 2667,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 9
+          "order": 11
         },
         {
           "id": "_nfCulGTBvM",
@@ -2857,7 +2875,7 @@
           "durationSec": 2687,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 10
+          "order": 12
         },
         {
           "id": "8msljf_aMDs",
@@ -2866,7 +2884,7 @@
           "durationSec": 2819,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 11
+          "order": 13
         },
         {
           "id": "MC7yXLjtmiU",
@@ -2875,7 +2893,7 @@
           "durationSec": 3056,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 12
+          "order": 14
         },
         {
           "id": "qLlnJuaza5A",
@@ -2884,7 +2902,7 @@
           "durationSec": 3211,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 13
+          "order": 15
         },
         {
           "id": "hSdG4A-pUro",
@@ -2893,7 +2911,7 @@
           "durationSec": 3259,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 14
+          "order": 16
         },
         {
           "id": "CbBsx-dCI88",
@@ -2902,7 +2920,7 @@
           "durationSec": 3560,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 15
+          "order": 17
         },
         {
           "id": "ecVQvgnKDug",
@@ -2911,7 +2929,7 @@
           "durationSec": 3065,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 16
+          "order": 18
         },
         {
           "id": "l3Wfm8zRs3g",
@@ -2920,7 +2938,7 @@
           "durationSec": 3261,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 17
+          "order": 19
         },
         {
           "id": "TR1bXXQVKtY",
@@ -2929,7 +2947,7 @@
           "durationSec": 3128,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 18
+          "order": 20
         },
         {
           "id": "JegZYWlaq8w",
@@ -2938,7 +2956,7 @@
           "durationSec": 3158,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 19
+          "order": 21
         },
         {
           "id": "KuMdgPu4HEI",
@@ -2947,7 +2965,7 @@
           "durationSec": 2902,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 20
+          "order": 22
         },
         {
           "id": "tn8ubczZpAo",
@@ -2956,7 +2974,7 @@
           "durationSec": 3739,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 21
+          "order": 23
         },
         {
           "id": "C1yk5wTwPsY",
@@ -2965,7 +2983,7 @@
           "durationSec": 3512,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 22
+          "order": 24
         },
         {
           "id": "SLVT8bWayY0",
@@ -2974,7 +2992,7 @@
           "durationSec": 3813,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 23
+          "order": 25
         },
         {
           "id": "IjOq5fAi4VM",
@@ -2983,7 +3001,7 @@
           "durationSec": 3964,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 24
+          "order": 26
         },
         {
           "id": "lkLt8CYqESQ",
@@ -2992,16 +3010,16 @@
           "durationSec": 3707,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 25
+          "order": 27
         },
         {
           "id": "806tA-GZWwE",
           "title": "If You Like Pasta + More | Bumble Nums + Kids Songs & Nursery Rhymes | Super Simple Songs",
           "displayTitle": "If You Like Pasta + More",
-          "durationSec": 3718,
+          "durationSec": 3727,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 26
+          "order": 28
         },
         {
           "id": "3r9Lk2wWqyc",
@@ -3010,31 +3028,13 @@
           "durationSec": 4168,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
-          "order": 27
+          "order": 29
         },
         {
           "id": "Uw0s_LtcH3k",
           "title": "What’s Your Name? + More | Sesame Street & Super Simple Songs Together! | 1 Hour of Kids Songs",
           "displayTitle": "What’s Your Name? + More",
           "durationSec": 3934,
-          "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
-          "group": "long",
-          "order": 28
-        },
-        {
-          "id": "Qow3qvEWFpE",
-          "title": "When We Go Camping + More | Kids Road Trip Songs | Super Simple Songs",
-          "displayTitle": "When We Go Camping + More",
-          "durationSec": 4064,
-          "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
-          "group": "long",
-          "order": 29
-        },
-        {
-          "id": "vnJUD6CHsUw",
-          "title": "This Is My Face + More | Nursery Rhymes & Sweet Songs for Playtime | Super Simple Songs",
-          "displayTitle": "This Is My Face + More",
-          "durationSec": 3868,
           "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
           "group": "long",
           "order": 30

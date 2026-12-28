@@ -1,6 +1,6 @@
 {
   "collectionId": "alphablocks",
-  "fetchedAt": "2026-11-17T01:14:31.923Z",
+  "fetchedAt": "2026-12-28T00:38:54.861Z",
   "groups": [
     {
       "id": "s1",
@@ -1224,19 +1224,19 @@
           "order": 20
         },
         {
-          "id": "kbJ4xhpP_Go",
-          "title": "Phonics - Learn to Read | Create Your Own Adventure | #ReadingMonth | Alphablocks",
+          "id": "Jf1js0MB5w8",
+          "title": "Phonics - Learn to Read | A is For April | Alphablocks",
           "displayTitle": "Phonics - Learn to Read",
-          "durationSec": 1807,
+          "durationSec": 2477,
           "channelId": "UC_qs3c0ehDvZkbiEbOj6Drg",
           "group": "mix30",
           "order": 21
         },
         {
-          "id": "Jf1js0MB5w8",
-          "title": "Phonics - Learn to Read | A is For April | Alphablocks",
+          "id": "kbJ4xhpP_Go",
+          "title": "Phonics - Learn to Read | Create Your Own Adventure | #ReadingMonth | Alphablocks",
           "displayTitle": "Phonics - Learn to Read",
-          "durationSec": 2477,
+          "durationSec": 1807,
           "channelId": "UC_qs3c0ehDvZkbiEbOj6Drg",
           "group": "mix30",
           "order": 22
@@ -1287,19 +1287,19 @@
           "order": 27
         },
         {
-          "id": "J0X1GR9UBpo",
-          "title": "Awesome Animals! | Learn to Read | @officialalphablocks",
-          "displayTitle": "Awesome Animals!",
-          "durationSec": 1847,
+          "id": "2SjpIxKtmpw",
+          "title": "1 Second From Every Episode! 🎥 | Learn to Read and Spell for Kids | Alphablocks",
+          "displayTitle": "1 Second From Every Episode!",
+          "durationSec": 1701,
           "channelId": "UC_qs3c0ehDvZkbiEbOj6Drg",
           "group": "mix30",
           "order": 28
         },
         {
-          "id": "2SjpIxKtmpw",
-          "title": "1 Second From Every Episode! 🎥 | Learn to Read and Spell for Kids | Alphablocks",
-          "displayTitle": "1 Second From Every Episode!",
-          "durationSec": 1701,
+          "id": "J0X1GR9UBpo",
+          "title": "Awesome Animals! | Learn to Read | @officialalphablocks",
+          "displayTitle": "Awesome Animals!",
+          "durationSec": 1847,
           "channelId": "UC_qs3c0ehDvZkbiEbOj6Drg",
           "group": "mix30",
           "order": 29

@@ -1,6 +1,6 @@
 {
   "collectionId": "octonauts",
-  "fetchedAt": "2026-11-17T01:14:31.923Z",
+  "fetchedAt": "2026-12-28T00:38:54.861Z",
   "groups": [
     {
       "id": "s1",
@@ -858,13 +858,103 @@
       "id": "mix",
       "videos": [
         {
+          "id": "r_Aub3bJOhY",
+          "title": "옥토넛 🧣 포근한 바다 모험 💙 어린이 애니메이션 전체 에피소드",
+          "displayTitle": "옥토넛 포근한 바다 모험 어린이 애니메이션 전체 에피소드",
+          "durationSec": 3601,
+          "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
+          "group": "mix",
+          "order": 1
+        },
+        {
+          "id": "uOE1P8v1VUQ",
+          "title": "옥토넛 🎁 옥토넛의 연말연시 구조 모험 🛟 어린이 전체 에피소드",
+          "displayTitle": "옥토넛 옥토넛의 연말연시 구조 모험 어린이 전체 에피소드",
+          "durationSec": 2397,
+          "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
+          "group": "mix",
+          "order": 2
+        },
+        {
+          "id": "bo_oQrHnKxU",
+          "title": "옥토넛 🦭 북극 모험과 겨울 구조 작전 ❄️ 어린이 전체 에피소드",
+          "displayTitle": "옥토넛 북극 모험과 겨울 구조 작전 어린이 전체 에피소드",
+          "durationSec": 2992,
+          "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
+          "group": "mix",
+          "order": 3
+        },
+        {
+          "id": "Zt79_OxSFPM",
+          "title": "실시간 ❄️ 옥토넛과 겨울 모험 🎄 전체 에피소드 🐧 어린이 만화 시간 방송",
+          "displayTitle": "실시간 옥토넛과 겨울 모험 전체 에피소드 어린이 만화 시간 방송",
+          "durationSec": 5041,
+          "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
+          "group": "mix",
+          "order": 4
+        },
+        {
+          "id": "5JZKSNzc2DY",
+          "title": "옥토넛 🎄 파도 아래 펼쳐지는 크리스마스 모험 🌊 어린이 전체 에피소드",
+          "displayTitle": "옥토넛 파도 아래 펼쳐지는 크리스마스 모험 어린이 전체 에피소드",
+          "durationSec": 1801,
+          "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
+          "group": "mix",
+          "order": 5
+        },
+        {
+          "id": "3f_VwCZ5v_U",
+          "title": "실시간 🔴 옥토넛 🐙 최고의 바다 모험 🌊🐙 어린이 교육 전체 에피소드",
+          "displayTitle": "실시간 옥토넛 최고의 바다 모험 어린이 교육 전체 에피소드",
+          "durationSec": 8373,
+          "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
+          "group": "mix",
+          "order": 6
+        },
+        {
+          "id": "KNjnsBhWyJU",
+          "title": "옥토넛 🍁 가을 탐험가와 바다의 발견 🔍 만화 전체 에피소드 1시간",
+          "displayTitle": "옥토넛 가을 탐험가와 바다의 발견 만화 전체 에피소드 1시간",
+          "durationSec": 4175,
+          "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
+          "group": "mix",
+          "order": 7
+        },
+        {
+          "id": "UVydh2mLvF4",
+          "title": "라이브 🔴 옥토넛 🍂 바다에서 즐기는 가을 🌪️🌊 어린이 교육 에피소드",
+          "displayTitle": "라이브 옥토넛 바다에서 즐기는 가을 어린이 교육 에피소드",
+          "durationSec": 9566,
+          "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
+          "group": "mix",
+          "order": 8
+        },
+        {
+          "id": "ZYgMVSTVSaY",
+          "title": "옥토넛 🐢 아기 동물들과 바다 가족 🐳 만화 전체 에피소드",
+          "displayTitle": "옥토넛 아기 동물들과 바다 가족 만화 전체 에피소드",
+          "durationSec": 3585,
+          "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
+          "group": "mix",
+          "order": 9
+        },
+        {
+          "id": "sjQAOiwqKAk",
+          "title": "라이브 🔴 옥토넛 🐙 얼음 가득한 북극 모험 ❄️🐳 어린이 교육 전체 에피소드",
+          "displayTitle": "라이브 옥토넛 얼음 가득한 북극 모험 어린이 교육 전체 에피소드",
+          "durationSec": 5512,
+          "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
+          "group": "mix",
+          "order": 10
+        },
+        {
           "id": "0Tmv63vARzA",
           "title": "옥토넛 🐚 전체 에피소드 🌊 바다의 가장 신기한 생물 탐험",
           "displayTitle": "옥토넛 전체 에피소드 바다의 가장 신기한 생물 탐험",
           "durationSec": 5970,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 1
+          "order": 11
         },
         {
           "id": "JmhhREHBdvY",
@@ -873,7 +963,7 @@
           "durationSec": 4196,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 2
+          "order": 12
         },
         {
           "id": "lgQJMWml6u0",
@@ -882,7 +972,7 @@
           "durationSec": 3598,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 3
+          "order": 13
         },
         {
           "id": "bfIka7cya2A",
@@ -891,7 +981,7 @@
           "durationSec": 11485,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 4
+          "order": 14
         },
         {
           "id": "f-c7QitKlxk",
@@ -900,7 +990,7 @@
           "durationSec": 7777,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 5
+          "order": 15
         },
         {
           "id": "lHU3S_8j_Nw",
@@ -909,7 +999,7 @@
           "durationSec": 7778,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 6
+          "order": 16
         },
         {
           "id": "0vk3HmgApL4",
@@ -918,7 +1008,7 @@
           "durationSec": 4197,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 7
+          "order": 17
         },
         {
           "id": "qMqAWc5to-U",
@@ -927,7 +1017,7 @@
           "durationSec": 4196,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 8
+          "order": 18
         },
         {
           "id": "LDQBlgmvcfc",
@@ -936,7 +1026,7 @@
           "durationSec": 7901,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 9
+          "order": 19
         },
         {
           "id": "1eo37zeDo0M",
@@ -945,7 +1035,7 @@
           "durationSec": 7777,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 10
+          "order": 20
         },
         {
           "id": "0ktTkgUNBeQ",
@@ -954,7 +1044,7 @@
           "durationSec": 1809,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 11
+          "order": 21
         },
         {
           "id": "3TVX05671Lo",
@@ -963,7 +1053,7 @@
           "durationSec": 9096,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 12
+          "order": 22
         },
         {
           "id": "S6Omr4aea-g",
@@ -972,7 +1062,7 @@
           "durationSec": 1810,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 13
+          "order": 23
         },
         {
           "id": "rNItjCRXNU8",
@@ -981,7 +1071,7 @@
           "durationSec": 14465,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 14
+          "order": 24
         },
         {
           "id": "6MD8fFRGoME",
@@ -990,7 +1080,7 @@
           "durationSec": 4793,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 15
+          "order": 25
         },
         {
           "id": "smCXOurkDfI",
@@ -999,106 +1089,7 @@
           "durationSec": 3723,
           "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
           "group": "mix",
-          "order": 16
-        },
-        {
-          "id": "v2EUHJwtqbw",
-          "title": "바다 탐험대 옥토넛 - ⛑️ 구조 팀 출동!  🛟 - 모음집",
-          "displayTitle": "구조 팀 출동!",
-          "durationSec": 3600,
-          "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
-          "group": "mix",
-          "order": 17
-        },
-        {
-          "id": "DufksGWb0RU",
-          "title": "바다 탐험대 옥토넛 - 🦠 야수의 배 🐋 - 모음집",
-          "displayTitle": "야수의 배",
-          "durationSec": 3600,
-          "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
-          "group": "mix",
-          "order": 18
-        },
-        {
-          "id": "EVH4ZqmB_z8",
-          "title": "바다 탐험대 옥토넛 - 👨 아버지의 날 어드벤처 스페셜! ⛑️ - 모음집",
-          "displayTitle": "아버지의 날 어드벤처 스페셜!",
-          "durationSec": 6357,
-          "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
-          "group": "mix",
-          "order": 19
-        },
-        {
-          "id": "Idrr2FYycy8",
-          "title": "바다 탐험대 옥토넛 - 🪸🐚 바닷속 모험 🐚🪸 - 30분+ 편집 - 모음집",
-          "displayTitle": "바닷속 모험",
-          "durationSec": 1810,
-          "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
-          "group": "mix",
-          "order": 20
-        },
-        {
-          "id": "clW5c0eV7cY",
-          "title": "바다 탐험대 옥토넛 - 🌈 무지개 바다 🌊 - 모음집",
-          "displayTitle": "무지개 바다",
-          "durationSec": 4196,
-          "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
-          "group": "mix",
-          "order": 21
-        },
-        {
-          "id": "SiUUXH6fPKI",
-          "title": "바다 탐험대 옥토넛 - 🐊 악어의 날을 축하해요! 🤗 - 30분+ 편집 - 모음집",
-          "displayTitle": "악어의 날을 축하해요!",
-          "durationSec": 1810,
-          "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
-          "group": "mix",
-          "order": 22
-        },
-        {
-          "id": "JiqXuVC7y_o",
-          "title": "바다 탐험대 옥토넛 - 🌊 세계 바다의 날 🌎 - 모음집",
-          "displayTitle": "세계 바다의 날",
-          "durationSec": 10762,
-          "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
-          "group": "mix",
-          "order": 23
-        },
-        {
-          "id": "k7hkToeni44",
-          "title": "바다 탐험대 옥토넛 - 🔍 사라진 옥토포드 🕵️  - 30분+ 편집 - 모음집",
-          "displayTitle": "사라진 옥토포드",
-          "durationSec": 1810,
-          "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
-          "group": "mix",
-          "order": 24
-        },
-        {
-          "id": "7Cx3KIG6O9E",
-          "title": "바다 탐험대 옥토넛 - 🫶 친구와 함께라면 🪸 - 180분+ 편집 - 모음집",
-          "displayTitle": "친구와 함께라면",
-          "durationSec": 11358,
-          "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
-          "group": "mix",
-          "order": 25
-        },
-        {
-          "id": "Bj1ywxydH1g",
-          "title": "바다 탐험대 옥토넛 - 🌊 바다의 속삭임 🐚 - 30분+ 편집 - 모음집",
-          "displayTitle": "바다의 속삭임",
-          "durationSec": 1810,
-          "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
-          "group": "mix",
           "order": 26
-        },
-        {
-          "id": "vCSMbIoAjk0",
-          "title": "바다 탐험대 옥토넛 - 💦  첨벙첨벙 바다 생물을 만나 봐요! 🦑 - 180분+ 편집 - 모음집",
-          "displayTitle": "첨벙첨벙 바다 생물을 만나 봐요!",
-          "durationSec": 11359,
-          "channelId": "UCKEGG4zVP3CGS_YSQOf654w",
-          "group": "mix",
-          "order": 27
         }
       ]
     }
